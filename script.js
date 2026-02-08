@@ -1,4 +1,4 @@
-const apiKey = "e88653d3dd563a66645c74b3da560fa3";
+const apiKey = "YOUR_API_KEY_HERE"; // paste your real key
 
 function getWeather() {
   const city = document.getElementById("cityInput").value;
